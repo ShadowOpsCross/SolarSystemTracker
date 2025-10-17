@@ -1,0 +1,5 @@
+-DWIN32
+-o
+C:/Games/Arsenii/Cpp/Projects/SolarSystemTracker/build/src/moc_solarsystemglwidget.cpp
+C:/Games/Arsenii/Cpp/Projects/SolarSystemTracker/src/solarsystemglwidget.h
+-DWIN32
